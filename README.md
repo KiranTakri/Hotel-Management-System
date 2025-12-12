@@ -1,2 +1,2 @@
 # Hotel-Management-System
-This project is made using jdbc
+Initiall project using jdbc
